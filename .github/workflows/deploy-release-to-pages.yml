@@ -27,7 +27,7 @@ jobs:
         run: |
           docker run --rm \
             -v $(pwd):/src \
-            emscripten/emsdk:latest \
+            emscripten/emsdk:7.0.3 \
             bash -c "npm ci --prefix front && make compile && make build"
 
       - name: Setup Pages
