@@ -58,8 +58,8 @@
       <img class="satellite" src={satelliteIcon} alt="Satellite icon" aria-hidden="true" style="height: 3em"/>
     </a>
     <nav>
-      <!-- <button onclick={() => loadPage('LessonPrefix')}>Test lesson</button> -->
-      <button onclick={() => loadPage('About', { title: 'This is about page!!!' })}>About</button>
+      <button onclick={() => loadPage('Morse')}>First lesson</button>
+      <button onclick={() => loadPage('Intro')}>About</button>
     </nav>
   </header>
   {#await pagePromise}

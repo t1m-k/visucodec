@@ -1,9 +1,85 @@
 <script>
   import { getContext } from "svelte";
-  const { wasm, loadPage } = getContext('context');
+  const { loadPage } = getContext('context');
 </script>
 
-<h1>Why do we need coding?</h1>
+<h1>About the project</h1>
+
+<p>
+  Every message that reaches you is a story that survived a journey.
+  VisuCodec lets you follow that journey with your own eyes.
+</p>
+
+<p>
+  Here you can learn how information is encoded, protect that knowledge from noise,
+  and see every idea come alive on screen — clear, visual, and hands-on.
+</p>
+
+<p>
+  We start with the classic Morse code, move through the ideas of Fano and Shannon,
+  and finish with modern coding theory, such as LDPC codes.
+  Step by step, you go from a simple to the codes that keep our world connected.
+</p>
+
+<p>
+  The project is only at its beginning, and that is the best part:
+  there is still so much left to explore.
+</p>
+
+<h2 class="section">Encryption, compression, coding</h2>
+
+<p>
+  Three words that sound alike but solve different problems.
+  Here is the simplest way to tell them apart.
+</p>
+
+<div class="cards">
+  <section class="card">
+    <h2>Encryption</h2>
+    <p class="goal">Hide the information.</p>
+    <p>
+      The meaning is deliberately concealed.
+      To anyone without the right knowledge, the message looks like noise;
+      with it, the message returns exactly as it was.
+      Unlike coding, the point is not to reformat the data
+      but to keep it away from the wrong hands.
+    </p>
+    <code>cat → fdw</code>
+  </section>
+
+  <section class="card">
+    <h2>Compression</h2>
+    <p class="goal">Take less space.</p>
+    <p>
+      The same content, stored or sent in fewer bits.
+      Lossy compression throws away what is not critical to perception.
+      Lossless compression keeps everything and restores it perfectly,
+      bit for bit, with no loss of meaning at all.
+    </p>
+    <code>aaaaabbb → 5a3b</code>
+  </section>
+
+  <section class="card">
+    <h2>Coding</h2>
+    <p class="goal">Change the form, keep the meaning.</p>
+    <p>
+      Encoding is reversible by everyone — no key needed.
+      It rewrites information into another representation,
+      and anyone with the same rules can read it back.
+      And here is the quiet twist: lossless compression
+      is also a form of coding.
+    </p>
+    <code>cat → 01100011 01100001 01110100</code>
+  </section>
+</div>
+
+<p class="bridge">
+  So encryption hides, compression shrinks, and coding rewrites.
+  Lossless compression lives on both sides of the line:
+  it is coding that also happens to shrink.
+</p>
+
+<h2 class="section">Why do we need coding?</h2>
 
 <p>
   Picture a satellite photographing the stars and sending the image down.
@@ -78,11 +154,18 @@
 </p>
 
 <div class="actions">
-  <button class="pill-button" onclick={() => loadPage('Concepts')}>Back</button>
+  <button class="pill-button" onclick={() => loadPage('Home')}>Back</button>
   <button class="pill-button" onclick={() => loadPage('Morse')}>Lesson 1</button>
 </div>
 
 <style>
+  h2.section {
+    font-size: clamp(22px, 2.2vw, 34px);
+    font-weight: 200;
+    text-align: center;
+    margin: 2.5rem auto 1rem;
+  }
+
   .cards {
     display: flex;
     flex-wrap: wrap;
